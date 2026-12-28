@@ -1,6 +1,6 @@
 # Supplementary Material for "Prediction of Ligand Binding Sites Using Improved Blind Docking Method with a Machine Learning-Based Scoring Function"
 
-How to use our method
+# Usage:
 
 (1)	Prepare the receptor and the ligand for LBS prediction. You can prepare the receptor and the ligand with AutodockTools (Morris et al., 2009) and OpenBabel (O'Boyle et al., 2011) or the recommended method for Autodock Vina 1.2.0 (see https://autodock-vina.readthedocs.io/en/latest/docking_basic.html).
 
@@ -70,3 +70,6 @@ If other docking software based on the old version of Vina is selected, the deta
  
     .\LBS_prediction_1pph\input_descriptors_from_BD.csv
 
+# Citation:
+
+Che, X., Chai, S., Zhang, Z., Zhang, L., 2022. Prediction of ligand binding sites using improved blind docking method with a Machine Learning-Based scoring function. Chem. Eng. Sci. 261, 117962. https://doi.org/10.1016/j.ces.2022.117962
